@@ -42,4 +42,23 @@ ENV/
 *~
 
 # Logs
-*.log 
+*.log
+
+# Credenciales, sesiones y datos locales
+!.env.example
+!.env.sample
+*.session
+*.session-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+*.log
+.coverage
+.coverage.*
